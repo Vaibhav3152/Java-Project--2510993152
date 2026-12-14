@@ -1,4 +1,4 @@
-# ZERO-SUM: CE-III milestone 1 (skeleton)
+# ZERO-SUM: CE-III milestone 1
 
 **ZERO-SUM: A Self-Learning Connect Four Engine Using Reinforcement Learning and Parallel Self-Play**
 
